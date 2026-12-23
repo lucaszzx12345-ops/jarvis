@@ -1,9 +1,9 @@
-﻿# Jarvis 1.0.2 — versão pronta (Windows)
+﻿# Jarvis 1.0.3 — versão pronta (Windows)
 
 Assistente de voz em português para Windows. **O código-fonte não é público.**
 Baixe o programa pronto na seção **Releases** abaixo:
 
-- **Download direto:** [Jarvis-versao-1.0.2.zip](https://github.com/lucaszzx12345-ops/jarvis/releases/download/v1.0.2/Jarvis-versao-1.0.2.zip) (portátil, ~35 MB) → extraia e rode `Jarvis\Jarvis.exe`
+- **Download direto:** [Jarvis-versao-1.0.3.zip](https://github.com/lucaszzx12345-ops/jarvis/releases/download/v1.0.3/Jarvis-versao-1.0.3.zip) (portátil, ~35 MB) → extraia e rode `Jarvis\Jarvis.exe`
 
 ## Como usar
 1. Extraia o ZIP em qualquer pasta.
@@ -12,7 +12,7 @@ Baixe o programa pronto na seção **Releases** abaixo:
 
 ## Recursos
 - Mudo real (botão **Ouvindo/Mudo** ou `Ctrl+Shift+M`)
-- Barra de chat (digita e envia para a mesma sessão de voz; `+` anexa imagem)
+- Barra de chat (digita e envia para a mesma sessão de voz; `+` anexa imagens, PDF, Word, Excel e texto)
 - Modo agente no PC com confirmação para ações destrutivas e pânico `Ctrl+Alt+Esc`
 - Voz personalizada opcional do ElevenLabs (configurável na engrenagem)
 
