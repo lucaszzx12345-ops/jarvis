@@ -1,9 +1,9 @@
-﻿# Jarvis 1.0.4 — versão pronta (Windows)
+﻿# Jarvis 1.0.3 — versão pronta (Windows)
 
 Assistente de voz em português para Windows. **O código-fonte não é público.**
 Baixe o programa pronto na seção **Releases** abaixo:
 
-- **Download direto:** [Jarvis-versao-1.0.4.zip](https://github.com/lucaszzx12345-ops/jarvis/releases/download/v1.0.4/Jarvis-versao-1.0.4.zip) (portátil, ~35 MB) → extraia e rode `Jarvis\Jarvis.exe`
+- **Download direto:** [Jarvis-versao-1.0.3.zip](https://github.com/lucaszzx12345-ops/jarvis/releases/download/v1.0.3/Jarvis-versao-1.0.3.zip) (portátil, ~35 MB) → extraia e rode `Jarvis\Jarvis.exe`
 
 ## Como usar
 1. Extraia o ZIP em qualquer pasta.
